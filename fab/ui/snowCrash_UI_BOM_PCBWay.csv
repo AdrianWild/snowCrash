@@ -1,0 +1,11 @@
+Item #,Designator,Qty,Manufacturer,Mfg Part #,Description / Value,Package/Footprint,Type,Your Instructions / Notes,Supplier Link (DigiKey)
+1,"C1,C2",2,Samsung Electro-Mechanics,CL05B103KB5NNNC,Cap MLCC 10nF 50V X7R 10% 0402,C_0402_1005Metric,SMD,,
+2,C3,1,Samsung Electro-Mechanics,CL05B104KO5NNNC,Cap MLCC 100nF 16V X7R 10% 0402,C_0402_1005Metric,SMD,,
+3,C4,1,Samsung Electro-Mechanics,CL21A106KAYNNNE,Cap MLCC 10uF 25V X5R 10% 0805,C_0805_2012Metric,SMD,,
+4,C5,1,Samsung Electro-Mechanics,CL05A105KA5NQNC,Cap MLCC 1uF 25V X5R 10% 0402,C_0402_1005Metric,SMD,,
+5,J1,1,Amphenol ICC (FCI),20021121-00020C4LF,Minitek127 header 2x10 1.27mm SMD vertical,Amphenol_Minitek127_20021121-00020_2x10_P1.27mm_Header_SMD_MatingMirror,SMD,UI board BOTTOM side. Mates with main board J10 pin n to pin n (mirror-numbered land pattern; the header itself has no keying). LCSC C239061,
+6,J3,1,JST,SM14B-SRSS-TB(LF)(SN),JST SH 14-pin 1.0mm side-entry SMD header,JST_SH_SM14B-SRSS-TB_1x14-1MP_P1.00mm_Horizontal,SMD,"Cable to knob board: JST SH 14-way (SHR-14V-S both ends), 30-50 mm, wires flat and parallel with no twist: UI pin n goes to knob pin 15-n",
+7,"R1,R2,R3,R4,R5,R6,R7,R11",8,YAGEO,RC0402FR-0710KL,Res thick film 10k 1% 62.5mW 0402,R_0402_1005Metric,SMD,,
+8,R8,1,YAGEO,RC0402FR-07330RL,Res thick film 330R 1% 62.5mW 0402,R_0402_1005Metric,SMD,,
+9,H4,1,Generic,M2.5 x 5mm brass standoff F-F + 2x M2.5x4 screws,OLED module top-right standoff,2.7mm NPTH,Mech,Fit by hand. The module's other corners are held by its soldered 7-pin header (J2) and clamped by the lid pads,
+10,"H1,H2,H3",3,Generic,M2 x 4mm pan-head screw,UI board to main-board M2x6 SMT standoffs H5/H6/H7,2.2mm NPTH,Mech,Fit by hand,
