@@ -1,0 +1,7 @@
+(version 1)
+
+(rule "edge_clearance_pcbway"
+  (constraint edge_clearance (min 0.3mm)))
+
+(rule "neckdown_pcbway"
+  (constraint track_width (min 0.15mm)))

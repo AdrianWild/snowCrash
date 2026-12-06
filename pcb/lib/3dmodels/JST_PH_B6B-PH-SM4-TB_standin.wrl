@@ -1,0 +1,59 @@
+#VRML V2.0 utf8
+# Stand-in for JST B6B-PH-SM4-TB (PH 2.0 mm, 6-pin, vertical SMD). Outline from the footprint; height approximate. Replace with the JST STEP when available.
+Transform { translation 0.0000 0.6890 0.2362
+  children Shape { appearance Appearance { material Material { diffuseColor 0.93 0.90 0.80 specularColor 0.3 0.3 0.3 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 6.2795 1.9685 0.4724 } } }
+Transform { translation 0.0000 1.5354 1.0827
+  children Shape { appearance Appearance { material Material { diffuseColor 0.93 0.90 0.80 specularColor 0.3 0.3 0.3 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 6.2795 0.2756 2.1654 } } }
+Transform { translation 0.0000 -0.1575 0.7283
+  children Shape { appearance Appearance { material Material { diffuseColor 0.93 0.90 0.80 specularColor 0.3 0.3 0.3 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 6.2795 0.2756 1.4567 } } }
+Transform { translation -3.0020 0.6890 1.0827
+  children Shape { appearance Appearance { material Material { diffuseColor 0.93 0.90 0.80 specularColor 0.3 0.3 0.3 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.2756 1.9685 2.1654 } } }
+Transform { translation 3.0020 0.6890 1.0827
+  children Shape { appearance Appearance { material Material { diffuseColor 0.93 0.90 0.80 specularColor 0.3 0.3 0.3 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.2756 1.9685 2.1654 } } }
+Transform { translation -1.9685 0.9843 1.0236
+  children Shape { appearance Appearance { material Material { diffuseColor 0.80 0.80 0.82 specularColor 0.7 0.7 0.7 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.1969 0.1969 1.5748 } } }
+Transform { translation -1.9685 -0.7874 0.0591
+  children Shape { appearance Appearance { material Material { diffuseColor 0.80 0.80 0.82 specularColor 0.7 0.7 0.7 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.1969 1.0236 0.1181 } } }
+Transform { translation -1.1811 0.9843 1.0236
+  children Shape { appearance Appearance { material Material { diffuseColor 0.80 0.80 0.82 specularColor 0.7 0.7 0.7 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.1969 0.1969 1.5748 } } }
+Transform { translation -1.1811 -0.7874 0.0591
+  children Shape { appearance Appearance { material Material { diffuseColor 0.80 0.80 0.82 specularColor 0.7 0.7 0.7 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.1969 1.0236 0.1181 } } }
+Transform { translation -0.3937 0.9843 1.0236
+  children Shape { appearance Appearance { material Material { diffuseColor 0.80 0.80 0.82 specularColor 0.7 0.7 0.7 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.1969 0.1969 1.5748 } } }
+Transform { translation -0.3937 -0.7874 0.0591
+  children Shape { appearance Appearance { material Material { diffuseColor 0.80 0.80 0.82 specularColor 0.7 0.7 0.7 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.1969 1.0236 0.1181 } } }
+Transform { translation 0.3937 0.9843 1.0236
+  children Shape { appearance Appearance { material Material { diffuseColor 0.80 0.80 0.82 specularColor 0.7 0.7 0.7 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.1969 0.1969 1.5748 } } }
+Transform { translation 0.3937 -0.7874 0.0591
+  children Shape { appearance Appearance { material Material { diffuseColor 0.80 0.80 0.82 specularColor 0.7 0.7 0.7 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.1969 1.0236 0.1181 } } }
+Transform { translation 1.1811 0.9843 1.0236
+  children Shape { appearance Appearance { material Material { diffuseColor 0.80 0.80 0.82 specularColor 0.7 0.7 0.7 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.1969 0.1969 1.5748 } } }
+Transform { translation 1.1811 -0.7874 0.0591
+  children Shape { appearance Appearance { material Material { diffuseColor 0.80 0.80 0.82 specularColor 0.7 0.7 0.7 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.1969 1.0236 0.1181 } } }
+Transform { translation 1.9685 0.9843 1.0236
+  children Shape { appearance Appearance { material Material { diffuseColor 0.80 0.80 0.82 specularColor 0.7 0.7 0.7 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.1969 0.1969 1.5748 } } }
+Transform { translation 1.9685 -0.7874 0.0591
+  children Shape { appearance Appearance { material Material { diffuseColor 0.80 0.80 0.82 specularColor 0.7 0.7 0.7 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.1969 1.0236 0.1181 } } }
+Transform { translation -3.2087 0.6890 0.0591
+  children Shape { appearance Appearance { material Material { diffuseColor 0.80 0.80 0.82 specularColor 0.7 0.7 0.7 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.5118 1.1811 0.1181 } } }
+Transform { translation 3.2087 0.6890 0.0591
+  children Shape { appearance Appearance { material Material { diffuseColor 0.80 0.80 0.82 specularColor 0.7 0.7 0.7 shininess 0.4 transparency 0.0 } }
+    geometry Box { size 0.5118 1.1811 0.1181 } } }

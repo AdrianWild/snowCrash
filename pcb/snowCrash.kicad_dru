@@ -1,0 +1,11 @@
+(version 1)
+
+(rule "fine_pitch_jlc_4L"
+  (constraint clearance (min 0.1mm))
+  (constraint track_width (min 0.1mm))
+  (constraint hole_size (min 0.2mm))
+  (constraint hole_clearance (min 0.2mm))
+  (constraint via_diameter (min 0.45mm)))
+
+(rule "edge_clearance_jlc"
+  (constraint edge_clearance (min 0.3mm)))

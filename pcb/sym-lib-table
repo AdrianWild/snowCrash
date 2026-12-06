@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+
+  (lib (name "SecureEraser") (type "KiCad") (uri "${KIPRJMOD}/lib/SecureEraser.kicad_sym") (options "") (descr "")))
